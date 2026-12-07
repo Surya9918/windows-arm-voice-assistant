@@ -1,0 +1,17 @@
+# Optional Speech & Advanced Browser Packages
+# -------------------------------------------------------------
+# Speech-to-Text (STT) - Offline transcription
+# faster-whisper runs natively on ARM64 CPU via int8 CTranslate2
+faster-whisper>=1.0.0
+
+# Audio Capture - Hardware microphone input
+# pyaudio requires PortAudio C library
+pyaudio>=0.2.13
+
+# Wake Word Engine - Ultra low idle CPU
+# openwakeword uses ONNX runtime (onnxruntime has ARM64 wheels on Windows)
+openwakeword>=0.6.0
+onnxruntime>=1.16.0
+
+# Headless Browser Automation (Playwright DOM engine)
+playwright>=1.40.0

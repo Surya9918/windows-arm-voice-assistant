@@ -1,0 +1,43 @@
+"""Core primitives, schemas, event bus, exceptions, and logging."""
+
+from .exceptions import (
+    AssistantError,
+    ConfigurationError,
+    LLMError,
+    LLMParseError,
+    LLMTimeoutError,
+    ToolError,
+    ToolNotFoundError,
+    ToolExecutionError,
+    ToolVerificationError,
+    SecurityError,
+    DangerousCommandError,
+    ConfirmationDeniedError,
+    AudioError,
+    STTError,
+    TTSError,
+    WakeWordError,
+    AgentLoopError,
+    MaxStepsExceededError,
+)
+
+__all__ = [
+    "AssistantError",
+    "ConfigurationError",
+    "LLMError",
+    "LLMParseError",
+    "LLMTimeoutError",
+    "ToolError",
+    "ToolNotFoundError",
+    "ToolExecutionError",
+    "ToolVerificationError",
+    "SecurityError",
+    "DangerousCommandError",
+    "ConfirmationDeniedError",
+    "AudioError",
+    "STTError",
+    "TTSError",
+    "WakeWordError",
+    "AgentLoopError",
+    "MaxStepsExceededError",
+]
